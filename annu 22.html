@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annu Mehndi Art - Professional Mehndi Designing Classes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(45deg, #d63384, #ff6b9d);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #ffd700;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(214,51,132,0.9), rgba(255,107,157,0.9)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><pattern id="mehndi" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M50 10 Q70 30 50 50 Q30 70 50 90 Q70 110 50 130" stroke="%23ff6b9d" stroke-width="2" fill="none" opacity="0.1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23mehndi)"/></svg>');
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #ffd700;
+            color: #d63384;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(255,215,0,0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255,215,0,0.6);
+        }
+        
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #d63384;
+        }
+        
+        .courses {
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .course-card {
+            background: linear-gradient(145deg, #fff, #f8f9fa);
+            padding: 2rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 2px solid transparent;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(214,51,132,0.2);
+            border-color: #d63384;
+        }
+        
+        .course-card h3 {
+            color: #d63384;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-section {
+            background: linear-gradient(45deg, #d63384, #ff6b9d);
+            color: white;
+            text-align: center;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .contact-item {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .contact-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .phone-link {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ffd700;
+            text-decoration: none;
+        }
+        
+        .location {
+            font-size: 1.1rem;
+            margin-top: 1rem;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            animation: bounce 2s infinite;
+        }
+        
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">🌿 Annu Mehndi Art</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Annu Mehndi Art</h1>
+            <p>Master the Art of Mehndi Designing<br>From Basic to Advanced Professional Courses</p>
+            <a href="#contact" class="cta-button">Register Now!</a>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="course-grid">
+                <div class="course-card">
+                    <h3>🎨 Basic Course</h3>
+                    <p>Perfect for beginners! Learn fundamental mehndi patterns, techniques, and designs.</p>
+                    <p><strong>Duration:</strong> Flexible batches</p>
+                </div>
+                <div class="course-card">
+                    <h3>✨ Advance Course</h3>
+                    <p>Professional-level training with complex designs, bridal mehndi, and advanced figures.</p>
+                    <p><strong>Duration:</strong> Comprehensive program</p>
+                </div>
+                <div class="course-card">
+                    <h3>👰‍♀️ Bridal Special</h3>
+                    <p>Specialized bridal mehndi designs for weddings and celebrations.</p>
+                    <p><strong>Next Batch:</strong> Starting 1st January</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="font-size: 1.2rem; color: #666;">
+                    <strong>Two Batches Starting: 1st January</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Ready to Start Your Mehndi Journey?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 3rem;">
+                Contact us today for registration and course details!
+            </p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>📞 Phone</h3>
+                    <a href="tel:+918128849684" class="phone-link">+91 8128849684</a>
+                </div>
+                <div class="contact-item">
+                    <h3>📍 Location</h3>
+                    <div class="location">
+                        61, Swagatam Residency<br>
+                        Ananda, Near Santanu School
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <h3>📅 Next Batch</h3>
+                    <p><strong>Starts:1st aprli</strong></p>
+                    <p>Basic to Advance Courses</p>
+                </div>
+                </div class="Google Maps">
+                     <div class="map-container" style="height:400px; border-radius:15px; overflow:hidden; margin-top:2rem;">
+    <iframe src="https://www.google.com/maps/embed?pb=YOUR_LOCATION" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/918128849684" class="whatsapp-float" target="_blank">
+        💬
+    </a>
+
+    <footer id="location">
+        <div class="container">
+            <p>&copy; 2025 Annu Mehndi Art. All rights reserved. | Professional Mehndi Designing Classes</p>
+        </div>
+    </footer>
+</body>
+</html>
